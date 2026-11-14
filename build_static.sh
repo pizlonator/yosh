@@ -45,7 +45,7 @@ cd ../..
 # no-shared so that we only install the static libssl.a/libcrypto.a)
 rm -rf openssl-build/extracted-source
 mkdir -p openssl-build
-../filc/projeny extract openssl.projeny openssl-build/extracted-source
+../filc/projeny extract zunsafe-openssl.projeny openssl-build/extracted-source
 cd openssl-build/extracted-source
 CC="$PWD/../../../build/bin/clang -g -O2 -yolo-assembler" ./Configure \
     zlib --prefix=$PWD/../../../pizfix --libdir=lib no-shared
